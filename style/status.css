@@ -6,7 +6,9 @@ body {
 }
 
 .section-above {
-    margin-bottom: 40px;
+    margin-top: 40px;
+    justify-content: left;
+    text-align: left;
 }
 
 .good-to-know {
@@ -65,7 +67,6 @@ body {
     color: white;
     font-family: 'Lobster', cursive;
 }
-
 .nav-links {
     list-style: none;
     display: flex;
