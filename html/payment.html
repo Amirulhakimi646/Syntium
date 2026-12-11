@@ -1,112 +1,84 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sephora Checkout</title>
-    <link rel="stylesheet" href="../style/payment.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Partner checkout | ProtectLah</title>
+  <link rel="stylesheet" href="../style/protectlah.css">
 </head>
-<body>
-    <div class="overlay"></div>
-    <div class="popup">
-        <span class="close-btn">X</span>
-        <div class="learn-more-section">
-            
-                <h3>What is Product Failure Protection?</h3>
-                <p>Product Failure Protection ensures coverage if you encounter issues with your skincare, makeup, or consumables purchased from us. This includes allergic reactions, product defects, or other specified problems.</p>
-        
-                <h3>Benefits:</h3>
-                <ul>
-                    <li><strong>Free Treatment or Replacement:</strong> If you experience an allergic reaction or adverse effects from a product purchased through our store, you are eligible for free treatment or replacement of the affected product.</li>
-                    <li><strong>Peace of Mind:</strong> Feel confident in your purchase knowing that you are protected against unforeseen issues with our products. This includes instances where a product does not perform as expected or causes unintended side effects.</li>
-                    <li><strong>Convenient Claims Process:</strong> Making a claim is straightforward. Simply contact our support team, and we will guide you through the process efficiently to ensure your issue is resolved promptly.</li>
-                    <li><strong>Quality Assurance:</strong> We stand behind the quality of our products. Product Failure Protection underscores our commitment to your satisfaction and safety by offering this added layer of assurance.</li>
-                </ul>
-        
-                <h3>Terms and Conditions:</h3>
-                <p>- Coverage extends for a specified duration after purchase.<br>
-                - Exclusions may apply, such as misuse or intentional damage to the product.<br>
-                - Read the full terms and conditions for detailed information.</p>
-        
-                <h3>Insurance Partner:</h3>
-                <p>We have partnered with [Insurance Company Name], a trusted provider specializing in consumer product protection. Their expertise ensures that claims are handled professionally and with care.</p>
-        
-                <h3>FAQs:</h3>
-                <dl>
-                    <dt>What does Product Failure Protection cover?</dt>
-                    <dd>Product defects, allergic reactions, and other specified issues.</dd>
-                    <dt>How do I make a claim?</dt>
-                    <dd>Contact our support team at [contact information] to initiate the claims process.</dd>
-                </dl>
-        
-                <p class="contact-us">For any questions about Product Failure Protection, please contact our support team at [support email/phone].</p>
-            
-        </div>
-            </div>
-    <div class="container">
-        <div class="header">
-            <img src="../images/sephora_logo.png" alt="Sephora Logo">
-            <button>View Navigation</button>
-        </div>
-        <div class="free-shipping">
-            <p>Yay! you’ve hit free shipping!</p>
-        </div>
-        <div class="info-message">
-            <p>Samples/gifts and some rewards are not available for Click & Collect orders</p>
-        </div>
-       
-        <div class="shopping-bag">
-            <h3>SHOPPING BAG</h3>
-            <table>
-                <thead>
-                    <tr>
-                        <th>PRODUCTS</th>
-                        <th>COLOR / TYPE</th>
-                        <th>PRICE</th>
-                        <th>QUANTITY</th>
-                        <th>TOTAL</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <td class="product-info">
-                            <img src="../images/supergoop.png" alt="Supergoop Product">
-                            <div>SUPERGOOP! Unseen Sunscreen Broad Spectrum SPF 40 PA+++</div>
-                        </td>
-                        <td>50ml</td>
-                        <td>RM186.00</td>
-                        <td><input type="number" value="1" min="1"></td>
-                        <td>RM186.00</td>
-                    </tr>
-                </tbody>
-            </table>
-        </div>
-        <div class="promo-code">
-            <h3>PROMO CODE</h3>
-            <input type="text" placeholder="Enter Promo Code">
-            <button>Apply</button>
-            <button>View All Promo Codes</button>
-        </div>
-        <div class="insurance-section">
-            <div id="hover-message">Get insured! This product contain materials that may cause skin inflamation.</div>
-            <div>
-            <img id="logo" src="../images/Screenshot 2024-07-07 043555.png" alt="" srcset="">
-            <h3 id="_text">Product Failure Protection (RM5.23)</h3>
-            <label>
-                <span id="_text2">Include Product Failure Protection</span>
-                <input type="checkbox" id="insurance-checkbox">
-            </label>
-            <a id="learn-more-link">Learn more</a>
-        </div>
-        </div>
-        <div class="order-summary">
-            <p>Subtotal: RM186.00</p>
-            <p id="insurance-charge" style="display: none;">Product Failure Protection: RM5.23</p>
-            <p>Total: RM186.00</p>
-            <p>3 payments of RM62.00 with <a href="#">atome</a></p>
-            <button>Secure Checkout</button>
-        </div>
+<body data-page="checkout" data-root="..">
+  <div data-header></div>
+
+  <main id="main">
+    <div class="store-header">
+      <div class="store-name">Kilau Beauty <small>A fictional shop, showing where ProtectLah sits in its checkout</small></div>
     </div>
-    <script src="../javascript/payment.js"></script>
+
+    <div class="checkout">
+      <section class="panel" aria-labelledby="bag-title">
+        <h2 id="bag-title" class="section-title">Your bag</h2>
+
+        <div class="bag-item">
+          <img src="../images/products/sunscreen.svg" alt="">
+          <div>
+            <h3>Daylight Veil Sunscreen SPF 40</h3>
+            <p class="meta">50 ml, RM186.00 each</p>
+            <div class="qty">
+              <label for="qty">Quantity</label>
+              <input type="number" id="qty" value="1" min="1" max="10">
+            </div>
+          </div>
+          <div class="price" id="line-total">RM186.00</div>
+        </div>
+
+        <label class="addon" id="addon" for="addon-check">
+          <div class="stamp" data-stamp><span>Protect<wbr>Lah</span></div>
+          <div class="copy">
+            <h3>Add product failure protection for <span id="addon-price">RM5.23</span></h3>
+            <p>If this sunscreen gives you a reaction in the next <span data-cover-days>60</span> days, ProtectLah pays for treatment or a replacement.
+              <button type="button" class="link-button" id="open-learn-more">What's covered</button></p>
+            <span class="warning">Contains fragrance, a common cause of skin irritation</span>
+          </div>
+          <input type="checkbox" id="addon-check">
+        </label>
+      </section>
+
+      <aside class="panel summary" aria-labelledby="summary-title">
+        <h2 id="summary-title">Order summary</h2>
+        <dl>
+          <dt>Subtotal</dt><dd id="subtotal">RM186.00</dd>
+          <dt data-protection-row hidden>Protection</dt><dd data-protection-row hidden id="protection">RM5.23</dd>
+          <dt>Shipping</dt><dd>Free</dd>
+          <dt class="total">Total</dt><dd class="total" id="total">RM186.00</dd>
+        </dl>
+        <p class="instalments" id="instalments">or 3 monthly payments of RM62.00</p>
+        <button class="btn btn-primary btn-block" type="button" id="place-order">Place order</button>
+        <div class="order-placed" id="order-placed" tabindex="-1" role="status" hidden></div>
+      </aside>
+    </div>
+  </main>
+
+  <dialog id="learn-more" aria-labelledby="learn-more-title">
+    <div class="dialog-body">
+      <button type="button" class="btn btn-secondary dialog-close" data-close>Close</button>
+      <h2 id="learn-more-title">What product failure protection covers</h2>
+      <h3>Covered</h3>
+      <ul>
+        <li>Allergic reactions or skin inflammation caused by the product, including doctor's fees and prescribed treatment.</li>
+        <li>Illness from a food or supplement product, if a doctor links it to the product.</li>
+        <li>A faulty or damaged product: we replace it or refund you.</li>
+      </ul>
+      <h3>Not covered</h3>
+      <ul>
+        <li>Using the product in a way the label warns against.</li>
+        <li>Reactions you've had to the same ingredient before.</li>
+      </ul>
+      <h3>How to claim</h3>
+      <p>Sign in to the ProtectLah claims portal, pick the product and upload your IC and any medical receipts. Cover lasts 60 days from the order date.</p>
+    </div>
+  </dialog>
+
+  <div data-footer></div>
+  <script src="../javascript/app.js"></script>
 </body>
 </html>

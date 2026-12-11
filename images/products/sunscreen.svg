@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Sunscreen tube">
+  <rect width="120" height="120" rx="20" fill="#FFF3E9"/>
+  <circle cx="86" cy="34" r="16" fill="#FFC36B"/>
+  <path d="M42 24h36l6 66a8 8 0 0 1-8 9H44a8 8 0 0 1-8-9z" fill="#FFFFFF" stroke="#1F1A3A" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="44" y="99" width="32" height="9" rx="3" fill="#FF9F6E" stroke="#1F1A3A" stroke-width="3"/>
+  <path d="M46 50h28" stroke="#FF9F6E" stroke-width="6" stroke-linecap="round"/>
+  <path d="M48 62h24M50 71h20" stroke="#1F1A3A" stroke-width="3" stroke-linecap="round" opacity=".35"/>
+</svg>

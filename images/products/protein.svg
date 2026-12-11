@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Protein drink tub">
+  <rect width="120" height="120" rx="20" fill="#EAF8F1"/>
+  <rect x="34" y="24" width="52" height="14" rx="4" fill="#3FBF8F" stroke="#1F1A3A" stroke-width="3"/>
+  <path d="M32 38h56l-4 58a6 6 0 0 1-6 6H42a6 6 0 0 1-6-6z" fill="#FFFFFF" stroke="#1F1A3A" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="60" cy="66" r="13" fill="#3FBF8F" opacity=".9"/>
+  <path d="M44 88h32" stroke="#1F1A3A" stroke-width="3" stroke-linecap="round" opacity=".35"/>
+</svg>

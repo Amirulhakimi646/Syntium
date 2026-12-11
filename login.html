@@ -1,142 +1,73 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
-
-    <link rel="stylesheet" href="../style/csslogin.css">
-    <title>Ludiflex | Login & Registration</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign in | ProtectLah</title>
+  <link rel="stylesheet" href="style/protectlah.css">
 </head>
-<body>
- <div class="wrapper">
-    <nav class="nav">
-        <div class="nav-logo">
-            <p>ProtectLah.</p>
+<body data-page="login" data-root=".">
+  <div data-header></div>
+
+  <main id="main">
+    <div class="auth">
+      <div class="page-head">
+        <h1>Your claims, in one place</h1>
+        <p>Sign in to see what's covered and file a claim. Any email and password works in this prototype.</p>
+      </div>
+
+      <div class="panel">
+        <div class="tabs" role="tablist" aria-label="Account">
+          <button type="button" role="tab" id="tab-signin" aria-selected="true" aria-controls="panel-signin">Sign in</button>
+          <button type="button" role="tab" id="tab-create" aria-selected="false" aria-controls="panel-create" tabindex="-1">Create account</button>
         </div>
-        <div class="nav-menu" id="navMenu">
-            <ul>
-                <li><a href="#" class="link active">HOME</a></li>
-                <li><a href="#" class="link">CLAIM</a></li>
-                <li><a href="#" class="link">PARTNERS</a></li>
-                <li><a href="#" class="link">ABOUT US</a></li>
-            </ul>
-        </div>
-        <div class="nav-button">
-            
-            <button class="btn white-btn" id="loginBtn" onclick="login()">Sign In</button>
-            <button class="btn" id="registerBtn" onclick="register()">Sign Up</button>
-        
-        </div>
-        <div class="nav-menu-btn">
-            <i class="bx bx-menu" onclick="myMenuFunction()"></i>
-        </div>
-    </nav>
-<!----------------------------- Form box ----------------------------------->    
-    <div class="form-box">
-        
-        <!------------------- login form -------------------------->
-        <div class="login-container" id="login">
-            <div class="top">
-                <span>Don't have an account? <a href="#" onclick="register()">Sign Up</a></span>
-                <header>Login</header>
+
+        <form id="panel-signin" role="tabpanel" aria-labelledby="tab-signin" data-auth>
+          <div class="field">
+            <label for="signin-email">Email</label>
+            <input type="email" id="signin-email" autocomplete="email" required>
+          </div>
+          <div class="field">
+            <label for="signin-password">Password</label>
+            <input type="password" id="signin-password" autocomplete="current-password" required>
+          </div>
+          <div class="row-between">
+            <label class="check"><input type="checkbox"> Keep me signed in</label>
+            <a href="#" onclick="return false">Forgot password?</a>
+          </div>
+          <button class="btn btn-primary btn-block" type="submit">Sign in</button>
+        </form>
+
+        <form id="panel-create" role="tabpanel" aria-labelledby="tab-create" data-auth hidden>
+          <div class="two-up">
+            <div class="field">
+              <label for="first-name">First name</label>
+              <input type="text" id="first-name" autocomplete="given-name" required>
             </div>
-            <div class="input-box">
-                <input type="text" class="input-field" placeholder="Username or Email">
-                <i class="bx bx-user"></i>
+            <div class="field">
+              <label for="last-name">Last name</label>
+              <input type="text" id="last-name" autocomplete="family-name" required>
             </div>
-            <div class="input-box">
-                <input type="password" class="input-field" placeholder="Password">
-                <i class="bx bx-lock-alt"></i>
-            </div>
-            <div class="input-box">
-                <a href="html/status.html">
-                <input type="submit" class="submit" value="Sign In">
-                </a>
-            </div>
-            <div class="two-col">
-                <div class="one">
-                    <input type="checkbox" id="login-check">
-                    <label for="login-check"> Remember Me</label>
-                </div>
-                <div class="two">
-                    <label><a href="#">Forgot password?</a></label>
-                </div>
-            </div>
-        </div>
-        <!------------------- registration form -------------------------->
-        <div class="register-container" id="register">
-            <div class="top">
-                <span>Have an account? <a href="#" onclick="login()">Login</a></span>
-                <header>Sign Up</header>
-            </div>
-            <div class="two-forms">
-                <div class="input-box">
-                    <input type="text" class="input-field" placeholder="Firstname">
-                    <i class="bx bx-user"></i>
-                </div>
-                <div class="input-box">
-                    <input type="text" class="input-field" placeholder="Lastname">
-                    <i class="bx bx-user"></i>
-                </div>
-            </div>
-            <div class="input-box">
-                <input type="text" class="input-field" placeholder="Email">
-                <i class="bx bx-envelope"></i>
-            </div>
-            <div class="input-box">
-                <input type="password" class="input-field" placeholder="Password">
-                <i class="bx bx-lock-alt"></i>
-            </div>
-            <div class="input-box">
-                <input type="submit" class="submit" value="Register">
-            </div>
-            <div class="two-col">
-                <div class="one">
-                    <input type="checkbox" id="register-check">
-                    <label for="register-check"> Remember Me</label>
-                </div>
-                <div class="two">
-                    <label><a href="#">Terms & conditions</a></label>
-                </div>
-            </div>
-        </div>
+          </div>
+          <div class="field">
+            <label for="create-email">Email</label>
+            <input type="email" id="create-email" autocomplete="email" required>
+          </div>
+          <div class="field">
+            <label for="create-password">Password</label>
+            <input type="password" id="create-password" autocomplete="new-password" minlength="8" required>
+            <p class="hint">At least 8 characters.</p>
+          </div>
+          <div class="row-between">
+            <label class="check"><input type="checkbox" required> I agree to the terms</label>
+          </div>
+          <button class="btn btn-primary btn-block" type="submit">Create account</button>
+        </form>
+      </div>
     </div>
-</div>   
-<script>
-   
-   function myMenuFunction() {
-    var i = document.getElementById("navMenu");
-    if(i.className === "nav-menu") {
-        i.className += " responsive";
-    } else {
-        i.className = "nav-menu";
-    }
-   }
- 
-</script>
-<script>
-    var a = document.getElementById("loginBtn");
-    var b = document.getElementById("registerBtn");
-    var x = document.getElementById("login");
-    var y = document.getElementById("register");
-    function login() {
-        x.style.left = "4px";
-        y.style.right = "-520px";
-        a.className += " white-btn";
-        b.className = "btn";
-        x.style.opacity = 1;
-        y.style.opacity = 0;
-    }
-    function register() {
-        x.style.left = "-510px";
-        y.style.right = "5px";
-        a.className = "btn";
-        b.className += " white-btn";
-        x.style.opacity = 0;
-        y.style.opacity = 1;
-    }
-</script>
+  </main>
+
+  <div data-footer></div>
+  <script src="javascript/app.js"></script>
 </body>
 </html>

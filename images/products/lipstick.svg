@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Lipstick">
+  <rect width="120" height="120" rx="20" fill="#FFECEF"/>
+  <path d="M50 30l20-8v30H50z" fill="#E0445E" stroke="#1F1A3A" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="46" y="52" width="28" height="14" rx="2" fill="#F5C56B" stroke="#1F1A3A" stroke-width="3"/>
+  <rect x="42" y="66" width="36" height="34" rx="4" fill="#1F1A3A"/>
+  <path d="M50 74v18" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" opacity=".4"/>
+</svg>

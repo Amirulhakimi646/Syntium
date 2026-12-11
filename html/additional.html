@@ -3,75 +3,80 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Insurance Claim Details</title>
-  <link rel="stylesheet" href="../style/additional.css">
-  <link href="https://fonts.googleapis.com/css2?family=Lobster&display=swap" rel="stylesheet">
-
+  <title>Claim details | ProtectLah</title>
+  <link rel="stylesheet" href="../style/protectlah.css">
 </head>
-<body>
-  <header>
-    <nav class="navbar">
-        <div class="logo">ProtectLah.</div>
-        <ul class="nav-links">
-            <li><a href="#">CLAIM</a></li>
-            <li><a href="#">PARTNERS</a></li>
-            <li><a href="#">ABOUT US</a></li>
-            <link href="https://fonts.googleapis.com/css2?family=Lobster&display=swap" rel="stylesheet">
+<body data-page="details" data-root="..">
+  <div data-header></div>
 
-           
-        </ul>
-    </nav>
-  </header>
-  
-  <main>
-    <section id="claim-details">
-      <div class="container">
-        <h2 id="title">Claim Details</h2>
-        <form id="claim-form" enctype="multipart/form-data">
-          <div class="form-group">
-            <label for="name">Full Name:</label>
-            <input type="text" id="name" name="name" required>
-          </div>
-          <div class="form-group">
-            <label for="email">Email Address:</label>
-            <input type="email" id="email" name="email" required>
-          </div>
-          <div class="form-group">
-            <label for="phone">Phone Number:</label>
-            <input type="tel" id="phone" name="phone" required>
-          </div>
-          <div class="form-group">
-            <label for="description">Description of Problem:</label>
-            <textarea id="description" name="description" rows="5" required></textarea>
-          </div>
-          <div class="form-group">
-            <label for="ic_copy">IC Copy (Identity Card Copy):</label>
-            <input type="file" id="ic_copy" name="ic_copy" accept=".pdf,.jpg,.jpeg,.png">
-          </div>
-          <div class="form-group">
-            <label for="hospital_receipts">Hospital Receipts:</label>
-            <input type="file" id="hospital_receipts" name="hospital_receipts" multiple accept=".pdf,.jpg,.jpeg,.png">
-          </div>
-          <div class="form-group">
-            <label for="diagnostics_reports">Diagnostics Reports:</label>
-            <input type="file" id="diagnostics_reports" name="diagnostics_reports" multiple accept=".pdf,.jpg,.jpeg,.png">
-          </div>
-          <div class="form-group">
-            <label for="itemised_bills">Itemised Hospital Bills:</label>
-            <input type="file" id="itemised_bills" name="itemised_bills" multiple accept=".pdf,.jpg,.jpeg,.png">
-          </div>
-          <a href="statusupdated.html" type="submit" id="submit-button">Submit</a>
-        </form>
+  <main id="main" class="narrow">
+    <div class="page-head">
+      <p class="step">Step 2 of 2</p>
+      <h1>Tell us what happened</h1>
+      <p>We use these details to assess your claim. In this prototype, nothing leaves your browser.</p>
+    </div>
+
+    <div class="claim-for" id="claim-for"></div>
+
+    <form id="details-form" class="panel" novalidate>
+      <div class="form-section">
+        <h2>Your details</h2>
+        <div class="field">
+          <label for="name">Full name</label>
+          <input type="text" id="name" name="name" autocomplete="name" aria-describedby="name-error">
+          <p class="error-text" id="name-error" hidden></p>
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" autocomplete="email" aria-describedby="email-error">
+          <p class="error-text" id="email-error" hidden></p>
+        </div>
+        <div class="field">
+          <label for="phone">Phone number</label>
+          <input type="tel" id="phone" name="phone" autocomplete="tel" placeholder="012-345 6789" aria-describedby="phone-error">
+          <p class="error-text" id="phone-error" hidden></p>
+        </div>
       </div>
-    </section>
+
+      <div class="form-section">
+        <h2>What happened</h2>
+        <div class="field">
+          <label for="description">Describe the problem</label>
+          <p class="hint">When you started using it, what you noticed, and any treatment so far.</p>
+          <textarea id="description" name="description" rows="5" aria-describedby="description-error"></textarea>
+          <p class="error-text" id="description-error" hidden></p>
+        </div>
+      </div>
+
+      <div class="form-section">
+        <h2>Documents</h2>
+        <div class="field">
+          <label for="ic_copy">Copy of your IC</label>
+          <input type="file" id="ic_copy" name="ic_copy" accept=".pdf,.jpg,.jpeg,.png" aria-describedby="ic_copy-error">
+          <p class="error-text" id="ic_copy-error" hidden></p>
+        </div>
+        <div class="field">
+          <label for="hospital_receipts">Clinic or hospital receipts <span class="hint">(optional)</span></label>
+          <input type="file" id="hospital_receipts" name="hospital_receipts" multiple accept=".pdf,.jpg,.jpeg,.png">
+        </div>
+        <div class="field">
+          <label for="diagnostics_reports">Doctor's report or diagnosis <span class="hint">(optional)</span></label>
+          <input type="file" id="diagnostics_reports" name="diagnostics_reports" multiple accept=".pdf,.jpg,.jpeg,.png">
+        </div>
+        <div class="field">
+          <label for="itemised_bills">Itemised bills <span class="hint">(optional)</span></label>
+          <input type="file" id="itemised_bills" name="itemised_bills" multiple accept=".pdf,.jpg,.jpeg,.png">
+        </div>
+      </div>
+
+      <div class="actions">
+        <a class="btn btn-secondary" href="selection.html">Back</a>
+        <button class="btn btn-primary" type="submit">Submit claim</button>
+      </div>
+    </form>
   </main>
 
-  <footer>
-    <div class="container">
-      <p>&copy; 2024 Protectlah. All rights reserved.</p>
-    </div>
-  </footer>
-
-  <script src="script.js"></script>
+  <div data-footer></div>
+  <script src="../javascript/app.js"></script>
 </body>
 </html>

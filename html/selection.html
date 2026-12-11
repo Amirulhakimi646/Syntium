@@ -3,80 +3,43 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Insurance Claims</title>
-  <link rel="stylesheet" href="../style/selection.css">
-  <link href="https://fonts.googleapis.com/css2?family=Lobster&display=swap" rel="stylesheet">
+  <title>File a claim | ProtectLah</title>
+  <link rel="stylesheet" href="../style/protectlah.css">
 </head>
-<body>
-  <header>
-    <nav class="navbar">
-      <div class="logo">ProtectLah.</div>
-      <ul class="nav-links">
-          <li><a href="#">CLAIM</a></li>
-          <li><a href="#">PARTNERS</a></li>
-          <li><a href="#">ABOUT US</a></li>
-         
-      </ul>
-  </nav>
-  </header>
-  
-  <main>
-    <section id="file-claim">
-      <div class="container">
-        <h2>File a Claim</h2>
-        <div id="device-selection">
-          <h3>Select Product</h3>
-          <div class="device-grid">
-            <div class="device-item" data-device="LipstickA">
-              <div class="device-img">
-                <img src="../images/lipstick_9909391 (1).png" alt="LipstickA Image">
-              </div>
-              <div class="device-info">
-                <h4>SUPERGOOP! Unseen Sunscreen Broad Spectrum SPF 40 PA+++</h4>
-               
-                <p>Purchased on SEPHORA</p>
-                <p>Coverage Time: 7/7/2024-7/9/2024</p>
-              </div>
-            </div>
-            <div class="device-item" data-device="MoisturizerB">
-              <div class="device-img">
-                <img src="../images/moisturizer_10248219.png" alt="MoisturizerB Image">
-              </div>
-              <div class="device-info">
-                <h4>Deep Hydration Moisturizing Cream | CeraVe</h4>
-                <p>Purchased on WATSON</p>
-                <p>Coverage Time:12/6/2024-12/8/2024</p>
-              </div>
-            </div>
-            <!-- Add more devices as needed -->
-          </div>
-        </div>
-        
-        <div id="problem-selection">
-          <h3>Select Problem</h3>
-          <select id="problem-type">
-            <option value="screen_issue">Skin Inflammation</option>
-            <option value="battery_problem">Consumables Poisoning</option>
-            <option value="software_glitch">Skin Allergy</option>
-            <!-- Add more options as needed -->
-          </select>
-        </div>
-        <a href="additional.html">
-        <button id="next-button" >Next</button>
-        </a>
+<body data-page="select" data-root="..">
+  <div data-header></div>
+
+  <main id="main">
+    <div class="page-head">
+      <p class="step">Step 1 of 2</p>
+      <h1>What do you want to claim for?</h1>
+      <p>You can claim for purchases that are still covered.</p>
+    </div>
+
+    <form id="select-form" novalidate>
+      <fieldset>
+        <legend class="section-title"><h2>Product</h2></legend>
+        <div class="product-choices" id="product-choices"></div>
+      </fieldset>
+
+      <div class="field">
+        <label for="problem">What happened?</label>
+        <select id="problem" name="problem">
+          <option value="inflammation">Skin inflammation</option>
+          <option value="allergy">Allergic reaction</option>
+          <option value="ingestion">Illness after eating or drinking it</option>
+          <option value="defect">Product faulty or damaged</option>
+        </select>
       </div>
-    </section>
-   
+
+      <div class="actions">
+        <a class="btn btn-secondary" href="status.html">Back to my claims</a>
+        <button class="btn btn-primary" type="submit" id="next">Continue</button>
+      </div>
+    </form>
   </main>
 
-  
-
-  <footer>
-    <div class="container">
-      <p>&copy; 2024 Protectlah. All rights reserved.</p>
-    </div>
-  </footer>
-
-  <script src="../javascript/selection.js"></script>
+  <div data-footer></div>
+  <script src="../javascript/app.js"></script>
 </body>
 </html>

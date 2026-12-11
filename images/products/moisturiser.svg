@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Moisturising cream jar">
+  <rect width="120" height="120" rx="20" fill="#EAF4FF"/>
+  <rect x="26" y="34" width="68" height="16" rx="5" fill="#6FA8FF" stroke="#1F1A3A" stroke-width="3"/>
+  <path d="M28 50h64v34a12 12 0 0 1-12 12H40a12 12 0 0 1-12-12z" fill="#FFFFFF" stroke="#1F1A3A" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M40 66h40" stroke="#6FA8FF" stroke-width="6" stroke-linecap="round"/>
+  <path d="M44 78h32" stroke="#1F1A3A" stroke-width="3" stroke-linecap="round" opacity=".35"/>
+</svg>

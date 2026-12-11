@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ProtectLah: protection for what you put on your skin</title>
+  <meta name="description" content="ProtectLah adds product failure protection to beauty and health purchases at checkout. A Hackinsan 2024 prototype.">
+  <link rel="stylesheet" href="style/protectlah.css">
+</head>
+<body data-page="home" data-root=".">
+  <div data-header></div>
+
+  <main id="main">
+    <section class="hero">
+      <div>
+        <h1>Protection for the things you put on your skin.</h1>
+        <p>ProtectLah lets you insure a sunscreen, lipstick or supplement for a few ringgit at checkout. If it gives you a reaction, you claim treatment costs online, without fighting the shop.</p>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="hero-receipt">
+          <img src="images/products/sunscreen.svg" alt="">
+          <div>
+            <strong>Daylight Veil Sunscreen</strong>
+            <div class="muted">RM186.00 + RM5.23 protection</div>
+          </div>
+          <div class="stamp" data-stamp><span>Covered until <span data-hero-until></span></span></div>
+        </div>
+        <div class="hero-receipt">
+          <img src="images/products/lipstick.svg" alt="">
+          <div>
+            <strong>Velvet Matte Lipstick</strong>
+            <div class="muted">Claim approved for an allergic reaction</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="paths" aria-label="Try the prototype">
+      <div class="path">
+        <h2>At the checkout</h2>
+        <p>See how a beauty shop offers ProtectLah next to the order total, with the price worked out from what's in the bag.</p>
+        <a class="btn btn-primary" href="html/payment.html">Open the partner checkout</a>
+      </div>
+      <div class="path">
+        <h2>After a reaction</h2>
+        <p>Sign in as a customer, check which purchases are covered, and file a claim with your IC and medical receipts.</p>
+        <a class="btn btn-secondary" href="login.html">Open the claims portal</a>
+      </div>
+    </section>
+
+    <section class="about">
+      <h2>How this was built</h2>
+      <div>
+        <p>ProtectLah won 2nd place in its category at Hackinsan 2024, a 24-hour hackathon at Universiti Sains Islam Malaysia. The brief was a digital insurance product for Gen Z.</p>
+        <p>Team: <a href="https://github.com/Amirulhakimi646">Amirulhakimi646</a> (partner checkout), <a href="https://github.com/ftinamni">ftinamni</a> (sign-in), <a href="https://github.com/MikailJazli7">Mikail Jazli</a> (claim status) and <a href="https://github.com/khairulimtiaz">Khairul Imtiaz</a> (filing a claim). The original 24-hour version is kept under the <a href="https://github.com/Amirulhakimi646/Syntium/tree/hackathon-2024">hackathon-2024</a> tag; this version was cleaned up and redesigned afterwards.</p>
+      </div>
+    </section>
+  </main>
+
+  <div data-footer></div>
+  <script src="javascript/app.js"></script>
+</body>
+</html>
